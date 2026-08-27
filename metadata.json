@@ -1,0 +1,6 @@
+{
+  "name": "Gemee",
+  "description": "A smart AI chatbot powered by the Gemini API that answers all your questions with accuracy, speed, and real-time insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
